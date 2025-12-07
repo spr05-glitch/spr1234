@@ -14,7 +14,7 @@ services:
     runtime: image
     # You can give the service any name
     name: n8n-service
-    image:
+    image: https://n8n-service-30hc.onrender.com/
       # Pulls the n8n image tagged as latest from Docker Hub
       url: docker.io/n8nio/n8n:latest
 
@@ -28,8 +28,8 @@ services:
       # Do not modify this value after it's generated!
       # If you do, you'll lose access to all credentials
       # encrypted with the previous value.
-      - key: N8N_ENCRYPTION_KEY
-        generateValue: true
+      - key: WEBHOOK_URL
+        generateValue: 
 
       # These automatically populate connection details 
       # for the Render Postgres database defined below
